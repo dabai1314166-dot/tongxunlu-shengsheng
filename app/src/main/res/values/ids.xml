@@ -1,0 +1,9 @@
+<resources>
+    <item type="id" name="contact_count" />
+    <item type="id" name="call_count" />
+    <item type="id" name="sms_count" />
+    <item type="id" name="date_start" />
+    <item type="id" name="date_end" />
+    <item type="id" name="sms_style" />
+    <item type="id" name="main_scroll" />
+</resources>

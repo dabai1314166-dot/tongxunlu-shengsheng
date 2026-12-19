@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">&#36890;&#35759;&#24405;&#29983;&#29983;</string>
+    <string name="count_value">%1$d</string>
+    <string name="select_all">全选本页</string>
+    <string name="clear_selection">清空选择</string>
+</resources>
